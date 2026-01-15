@@ -1,0 +1,3 @@
+User-agent: *
+Disallow:
+Sitemap: https://guileless-bubblegum-c875ef.netlify.app/sitemap.xml
